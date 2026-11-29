@@ -109,3 +109,21 @@ Etsy の検索窓に下の語を**打つだけ**（Enter 前）で、**下に出
 
 結果を見て、**候補に出る（＝検索されている）が、上位に織りの大手が少ない語**を、各色のタイトルの先頭とタグに入れ替える。
 （今のタイトルは全色 `Mountain Tapestry Wall Hanging,` で始まり、4商品が同じ語で自分同士も食い合っている）
+
+## G2 の結果（2026-11-29・本人のスクショ 1回目）
+
+候補の欄の1行目は**打った語そのもの**が出るだけ（薄い字）。2行目以降の「続き」が出る語＝よく検索されている語。
+
+| 打った語 | 出た続き | 判定 |
+|---|---|---|
+| **`night sky tapestry`** | **wall hanging / large / for wall** / crochet pattern | **◎ 強い。** しかも `large` `wall hanging` が続く＝大判の壁掛けを探している人 |
+| `moon mountain tapestry` | なし | △ 検索は少ない |
+| `crescent moon tapestry` | crochet pattern（編み物の図案） | ✕ 編み物を探す人の語 |
+| `desert sunset tapestry` | なし | △ |
+| `sunset mauntain tapestry` | （**綴り違い** mauntain のため無効） | 打ち直し |
+
+→ **「夜」のタイトルの先頭を `Night Sky Tapestry Wall Hanging` に変える。** タグにも `night sky tapestry`・`large tapestry` を残す。
+残り：`sunset mountain tapestry`（正しい綴り）/ `pink mountain tapestry` / `sage green tapestry` / `green mountain tapestry` / `minimalist mountain tapestry` / `boho mountain tapestry`
+
+## G1：プロフィールは A（本人決定・2026-11-29）
+同じ Pinterest ログインに、**Etsy の店（OnePureStrike）用のビジネスプロフィールを追加**する。カレンダーの Kiso Valley Light とは分ける。
