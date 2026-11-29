@@ -151,3 +151,19 @@ Etsy の検索窓に下の語を**打つだけ**（Enter 前）で、**下に出
 夕暮れ・夜明けは追加の確認待ち：`boho sunset tapestry` / `pink tapestry` / `boho sun tapestry`
 - 追加：`minimalist mountain tapestry`・`boho mountain tapestry` も**続きなし**（打った語のみ）。「mountain」を含む組み合わせは全滅
 - Pinterest：`アカウントを追加する` 画面（既存のアカウント／新しい個人アカウント／**ビジネスアカウント（無料）を作成する**）→ 右を選ぶ（2026-11-29）
+
+## G2 の結果（3回目）と、4色のタイトル確定（2026-11-29）
+
+| 打った語 | 出た続き | 判定 |
+|---|---|---|
+| **`pink tapestry`** | **wall art / wall hanging** / hanging ほか | **◎ 強い** |
+| `boho sunset tapestry` | なし | △ |
+
+| 色 | タイトルの先頭（検索で強かった語） |
+|---|---|
+| 夜 | `Night Sky Tapestry Wall Hanging` |
+| 森 | `Sage Green Tapestry Hanging` |
+| 夜明け | `Pink Tapestry Wall Hanging` |
+| 夕暮れ | `Boho Tapestry Wall Hanging`（`boho tapestry` は `docs/03` で強かった。夕暮れ固有の強い語は見つからず） |
+
+4色とも先頭の語が違う＝**自分の商品同士で食い合わない。** `title.txt` / `tags.txt` 更新済み（検査OK）。Etsy への反映は本人がまとめて。

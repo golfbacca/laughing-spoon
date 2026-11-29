@@ -15,12 +15,18 @@ LISTINGS = {
                "wall hanging", "boho tapestry", "mountain tapestry", "starry sky decor",
                "navy wall art", "bedroom wall decor", "dorm room decor", "minimalist wall art",
                "landscape tapestry"]),
-    "dusk": ("Mountain Tapestry Wall Hanging, Boho Sunset Tapestry, Large Desert Sun Wall Art, "
-             "Terracotta Minimalist Landscape Decor",
-             ["sunset tapestry", "desert wall art", "terracotta decor", "boho sun tapestry"]),
-    "dawn": ("Mountain Tapestry Wall Hanging, Pink Sunrise Tapestry, Large Boho Wall Art, "
-             "Pastel Minimalist Landscape Bedroom Decor",
-             ["sunrise tapestry", "pink tapestry", "pastel wall art", "boho sun tapestry"]),
+    "dusk": ("Boho Tapestry Wall Hanging, Large Sunset Mountain Tapestry, Desert Sun Wall Art, "
+             "Terracotta Bedroom Decor, Minimalist Landscape",
+             ["boho tapestry", "sunset tapestry", "boho sun tapestry", "large tapestry",
+              "wall hanging", "terracotta decor", "desert wall art", "mountain tapestry",
+              "minimalist wall art", "bedroom wall decor", "dorm room decor", "landscape tapestry",
+              "living room decor"]),
+    "dawn": ("Pink Tapestry Wall Hanging, Large Pink Sunrise Mountain Tapestry, Pastel Boho Wall Art, "
+             "Girly Bedroom Decor, Dorm Room Decor",
+             ["pink tapestry", "pink wall art", "pastel wall art", "large tapestry",
+              "wall hanging", "boho tapestry", "sunrise tapestry", "mountain tapestry",
+              "minimalist wall art", "bedroom wall decor", "dorm room decor", "landscape tapestry",
+              "girly room decor"]),
     "sage": ("Sage Green Tapestry Hanging, Large Mountain Wall Hanging, Minimalist Sun Tapestry, "
              "Boho Nature Wall Art, Green Bedroom Decor",
              ["sage green tapestry", "sage green decor", "green tapestry", "large tapestry",
