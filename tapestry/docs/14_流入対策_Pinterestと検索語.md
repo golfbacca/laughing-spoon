@@ -127,3 +127,25 @@ Etsy の検索窓に下の語を**打つだけ**（Enter 前）で、**下に出
 
 ## G1：プロフィールは A（本人決定・2026-11-29）
 同じ Pinterest ログインに、**Etsy の店（OnePureStrike）用のビジネスプロフィールを追加**する。カレンダーの Kiso Valley Light とは分ける。
+
+## G2 の結果（2回目・2026-11-29）
+
+| 打った語 | 出た続き | 判定 |
+|---|---|---|
+| **`sage green tapestry`** | **hanging** / blanket / fabric / pillow | **◎ 強い**（`hanging`＝壁掛け） |
+| `pink mountain tapestry` | なし | △ |
+| `sunset mountain tapestry` | なし | △ |
+| `green mountain tapestry` | なし | △ |
+| `pink sunrise tapestry` | **打った語の行すら出ない** | ✕ |
+
+**まとめ：色＋「mountain」の組み合わせは、どれも検索されていない。** 強いのは `night sky tapestry` と `sage green tapestry`（＋`docs/03` の `boho tapestry` `celestial tapestry`）。
+→ 「山」は主役の語から外し、**色や雰囲気の語を先頭に**する。
+
+### 改訂したタイトル（`listing/M01_<色>/title.txt`・`tags.txt` を更新済み）
+
+| 色 | 新しいタイトル | 訳 |
+|---|---|---|
+| 夜 | `Night Sky Tapestry Wall Hanging, Large Moon and Mountains Tapestry, Celestial Boho Wall Art, Navy Bedroom Decor, Dorm Wall Decor` | 夜空のタペストリー 壁掛け／大判の月と山のタペストリー／天体のボーホー壁飾り／紺の寝室の飾り／寮の壁飾り |
+| 森 | `Sage Green Tapestry Hanging, Large Mountain Wall Hanging, Minimalist Sun Tapestry, Boho Nature Wall Art, Green Bedroom Decor` | セージグリーンのタペストリー 壁掛け／大判の山の壁掛け／ミニマルな太陽のタペストリー／ボーホーな自然の壁飾り／緑の寝室の飾り |
+
+夕暮れ・夜明けは追加の確認待ち：`boho sunset tapestry` / `pink tapestry` / `boho sun tapestry`

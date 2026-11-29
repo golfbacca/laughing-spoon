@@ -8,24 +8,31 @@ COMMON_TAGS = ["mountain tapestry", "wall hanging", "large tapestry", "boho tape
                "mountain wall art", "minimalist wall art", "bedroom wall decor",
                "dorm room decor", "landscape tapestry"]
 LISTINGS = {
-    "night": ("Mountain Tapestry Wall Hanging, Moon and Stars Celestial Tapestry, "
-              "Large Boho Wall Art, Minimalist Night Sky Bedroom Decor",
-              ["celestial tapestry", "moon tapestry", "night sky tapestry", "starry sky decor"]),
+    # 2026-11-29 改訂：オートコンプリートで強かった語を先頭に（docs/14 G2）。13個そろえた色はそのまま使う
+    "night": ("Night Sky Tapestry Wall Hanging, Large Moon and Mountains Tapestry, "
+              "Celestial Boho Wall Art, Navy Bedroom Decor, Dorm Wall Decor",
+              ["night sky tapestry", "celestial tapestry", "moon tapestry", "large tapestry",
+               "wall hanging", "boho tapestry", "mountain tapestry", "starry sky decor",
+               "navy wall art", "bedroom wall decor", "dorm room decor", "minimalist wall art",
+               "landscape tapestry"]),
     "dusk": ("Mountain Tapestry Wall Hanging, Boho Sunset Tapestry, Large Desert Sun Wall Art, "
              "Terracotta Minimalist Landscape Decor",
              ["sunset tapestry", "desert wall art", "terracotta decor", "boho sun tapestry"]),
     "dawn": ("Mountain Tapestry Wall Hanging, Pink Sunrise Tapestry, Large Boho Wall Art, "
              "Pastel Minimalist Landscape Bedroom Decor",
              ["sunrise tapestry", "pink tapestry", "pastel wall art", "boho sun tapestry"]),
-    "sage": ("Mountain Tapestry Wall Hanging, Sage Green Tapestry, Large Boho Sun Wall Art, "
-             "Minimalist Nature Landscape Bedroom Decor",
-             ["sage green decor", "green tapestry", "nature tapestry", "sun tapestry"]),
+    "sage": ("Sage Green Tapestry Hanging, Large Mountain Wall Hanging, Minimalist Sun Tapestry, "
+             "Boho Nature Wall Art, Green Bedroom Decor",
+             ["sage green tapestry", "sage green decor", "green tapestry", "large tapestry",
+              "wall hanging", "boho tapestry", "mountain tapestry", "sun tapestry",
+              "nature tapestry", "minimalist wall art", "bedroom wall decor", "dorm room decor",
+              "landscape tapestry"]),
 }
 BANNED = ["woven", "cotton", "linen", "fringe", "handmade"]  # 事実と違う語（docs/05）
 
 ok = True
 for k, (title, extra) in LISTINGS.items():
-    tags = COMMON_TAGS + extra
+    tags = extra if len(extra) == 13 else COMMON_TAGS + extra
     probs = []
     if len(title) > 140:
         probs.append(f"タイトル{len(title)}字")
@@ -82,7 +89,7 @@ for k, (title, extra) in LISTINGS.items():
     d = os.path.join(root, f"M01_{k}")
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "title.txt"), "w").write(title + "\n")
-    open(os.path.join(d, "tags.txt"), "w").write(", ".join(COMMON_TAGS + extra) + "\n")
+    open(os.path.join(d, "tags.txt"), "w").write(", ".join(extra if len(extra) == 13 else COMMON_TAGS + extra) + "\n")
     open(os.path.join(d, "description.txt"), "w").write(desc)
 print("コピー用ファイルを listing/M01_<色>/ に書き出した")
 raise SystemExit(0 if ok else 1)
