@@ -149,3 +149,5 @@ Etsy の検索窓に下の語を**打つだけ**（Enter 前）で、**下に出
 | 森 | `Sage Green Tapestry Hanging, Large Mountain Wall Hanging, Minimalist Sun Tapestry, Boho Nature Wall Art, Green Bedroom Decor` | セージグリーンのタペストリー 壁掛け／大判の山の壁掛け／ミニマルな太陽のタペストリー／ボーホーな自然の壁飾り／緑の寝室の飾り |
 
 夕暮れ・夜明けは追加の確認待ち：`boho sunset tapestry` / `pink tapestry` / `boho sun tapestry`
+- 追加：`minimalist mountain tapestry`・`boho mountain tapestry` も**続きなし**（打った語のみ）。「mountain」を含む組み合わせは全滅
+- Pinterest：`アカウントを追加する` 画面（既存のアカウント／新しい個人アカウント／**ビジネスアカウント（無料）を作成する**）→ 右を選ぶ（2026-11-29）
