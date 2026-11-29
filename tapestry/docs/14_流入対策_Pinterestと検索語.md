@@ -167,3 +167,4 @@ Etsy の検索窓に下の語を**打つだけ**（Enter 前）で、**下に出
 | 夕暮れ | `Boho Tapestry Wall Hanging`（`boho tapestry` は `docs/03` で強かった。夕暮れ固有の強い語は見つからず） |
 
 4色とも先頭の語が違う＝**自分の商品同士で食い合わない。** `title.txt` / `tags.txt` 更新済み（検査OK）。Etsy への反映は本人がまとめて。
+- 2026-11-29：Pinterest のビジネスアカウントを**別の Gmail で新規作成**（stillvalleyhome のアドレスは使用済みだったため）。Kiso Valley Light とはログイン切り替えで行き来する
