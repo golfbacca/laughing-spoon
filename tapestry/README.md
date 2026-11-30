@@ -22,6 +22,7 @@
 | `docs/12_新しい店の開設手順.md` | ★新しいEtsyアカウント→開店→Printifyにつなぐ→下書きをコピー |
 | `docs/13_OnePureStrikeで公開する手順.md` | ★**公開の手順**（Printify仕上げ→Publish→30%セール→Etsy側の整え） |
 | `docs/14_流入対策_Pinterestと検索語.md` | ★ピン9枚の文言・確かめる検索語の一覧 |
+| `docs/15_ピン投稿一覧.md` | ★ピン9枚の投稿順・リンク・文言（コピー用）・4色の商品URL |
 | `tools/make_pins.py` → `pins/` | Pinterest用の縦長ピン（1000×1500）9枚 |
 | `tools/compose_room.py` → 1・2・4枚目 | 部屋の写真に4色を貼り込む |
 | `tools/make_listing.py` → `listing/M01_<色>/` | 写真を使わない出品画像（3・5・6・7枚目） |
