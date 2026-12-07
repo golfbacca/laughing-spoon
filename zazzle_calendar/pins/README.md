@@ -29,3 +29,21 @@
 - 説明文：`Know someone who loves Japan, or who has walked the Nakasendo Trail? This 2027 wall calendar brings a year of Tsumago and the Kiso Valley to their wall: ice lanterns, cherry blossoms, lanterns after the rain, and snow on the old road. Every photo was taken by my father in our hometown.`
 - ボード：Japan Travel Gift Ideas
 - リンク：**Large**（同上）
+
+## 追加：12月のピン3枚（2026-12-07）
+作り方：`python3 zazzle_calendar/tools/make_dec_pins.py`（写真は無加工・AI不使用）。12/8・12/10・12/12 に1枚ずつ公開を予定
+
+### `pin_16_sunset_2027.jpg`（9月の夕焼け＋大きな「2027」）→ リンク：Medium
+- タイトル：`2027 Wall Calendar: Autumn Sunset over Japan's Kiso Valley`
+- 説明文：`A violet and gold sunset over the mountains of the Kiso Valley, under the rippled autumn clouds the Japanese call iwashi-gumo, "sardine clouds." It is the September page of our 2027 photo wall calendar of Tsumago, an old post town on the Nakasendo road. Every photo was taken by my father in and around our hometown.`
+- ボード：Tsumago & the Kiso Valley, Japan
+
+### `pin_17_four_seasons.jpg`（春夏秋冬の4枚）→ リンク：Medium
+- タイトル：`A Year in a Japanese Post Town: Tsumago 2027 Photo Calendar`
+- 説明文：`Spring cherry blossoms, lanterns after a summer rain, a misty autumn day, and snow on the stone steps. Four seasons in Tsumago, an Edo-period post town on Japan's Nakasendo road, from our 2027 photo wall calendar. Every photo was taken by my father in our hometown in the Kiso Valley.`
+- ボード：Nakasendo Trail
+
+### `pin_18_start_2027.jpg`（1月の柿「Start the Year in Tsumago」）→ リンク：Large
+- タイトル：`Start 2027 in Tsumago, Japan: Snowy Persimmons Wall Calendar`
+- 説明文：`January opens with persimmons under fresh snow in the hills of Japan's Kiso Valley. Our 2027 photo wall calendar brings twelve months of Tsumago, an old post town on the Nakasendo road, to your wall. Every photo was taken by my father in our hometown.`
+- ボード：Japan Travel Gift Ideas
