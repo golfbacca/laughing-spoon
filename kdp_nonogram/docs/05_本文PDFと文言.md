@@ -6,17 +6,17 @@
 
 | もの | 場所 |
 |---|---|
-| 本文PDF（第1版・96ページ） | `book/interior_v1.pdf` |
-| 並び順の表（番号・ページ・題・難しさ） | `book/interior_v1_並び順.tsv` |
+| 本文PDF（第2版・96ページ。ペンネーム入り） | `book/interior_v2.pdf` |
+| 並び順の表（番号・ページ・題・難しさ） | `book/interior_v2_並び順.tsv` |
 | 作る道具 | `tools/build_book.py` |
 
 作り直すとき：
 
 ```bash
-cd kdp_nonogram && python3 tools/build_book.py book/interior_v1.pdf "ペンネーム"
+cd kdp_nonogram && python3 tools/build_book.py book/interior_v2.pdf "Seiji Harima"
 ```
 
-ペンネームを省くと `[PEN NAME]` と入る（いまはこの状態）。日本語の書体が要るので、新しい環境では先に
+ペンネームを省くと `[PEN NAME]` と入る。日本語の書体が要るので、新しい環境では先に
 `apt-get install -y fonts-ipaexfont-gothic`。
 
 ## 実測
@@ -62,11 +62,15 @@ cd kdp_nonogram && python3 tools/build_book.py book/interior_v1.pdf "ペンネ�
 - 巡回数の幅：15×15は2〜8、20×20は2〜7、25×25は3〜10、30×30は3〜9
 - 15×15のフォルダには正方形でない絵が3つある（新幹線15×9・扇子15×10・おにぎり15×13）。そのまま載せている
 
-## 本人に決めてもらうこと
+## 本人が決めたこと（2026-12-16）
 
-1. **ペンネーム**（扉・著作権表示に入る。いまは `[PEN NAME]`）
-2. 並び順はこの決め方でよいか（題材の並びを手で入れ替えたい所があれば）
-3. 文言（下）に直したい所があるか
+| 項目 | 決定 |
+|---|---|
+| **ペンネーム** | **はりま せいじ**。本には英語で **`Seiji Harima`**（名→姓の順）と入れた。これまで使った名義は「司 誠」と「はりま せいじ」。**次のぬりえも「はりま せいじ」で出す予定**なので、そろえる |
+| 並び順 | この決め方でOK |
+| PDFの見た目・文言 | OK |
+
+⚠ **KDPの著者名は、既刊と1文字でも違うと別の著者として扱われる。** 既刊で「はりま せいじ」を英語でどうつづったか（`Seiji Harima` か、姓名の順が逆か、など）を登録の前に本人に確かめ、同じつづりにする。
 
 ## 本に入れた英語の文言と日本語訳
 
@@ -79,12 +83,12 @@ cd kdp_nonogram && python3 tools/build_book.py book/interior_v1.pdf "ペンネ�
 
 ### 著作権表示（2ページ）
 
-> Copyright © 2026 [PEN NAME]. All rights reserved.
+> Copyright © 2026 Seiji Harima. All rights reserved.
 > No part of this book may be reproduced, stored, or shared in any form without written permission from the publisher, except for brief quotations in a review. You may photocopy puzzle pages for your own personal use.
 > All 120 puzzles were checked by computer: each one has exactly one solution and can be finished by logic alone, with no guessing.
 > First edition, 2026
 
-訳：著作権 © 2026 [ペンネーム]。無断転載を禁じます。書評での短い引用を除き、発行者の書面の許可なく、
+訳：著作権 © 2026 Seiji Harima。無断転載を禁じます。書評での短い引用を除き、発行者の書面の許可なく、
 本書のどの部分も複製・保存・共有できません。ご自身で使うために問題ページをコピーするのは構いません。
 120問はすべてコンピュータで検査しました。どの問題も答えは1つだけで、当てずっぽうなしに論理だけで解き切れます。
 初版 2026年。
