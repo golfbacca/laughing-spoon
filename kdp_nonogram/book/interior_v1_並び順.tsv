@@ -1,0 +1,121 @@
+番号	ページ	段階	題	巡回数	1巡目で残る割合	ファイル
+1	7	Level 1 · Warm-up Kanji	Yama 山 (mountain)	1	0.0	puzzles10/01_yama.txt
+2	7	Level 1 · Warm-up Kanji	Kawa 川 (river)	2	0.12	puzzles10/02_kawa.txt
+3	7	Level 1 · Warm-up Kanji	Hi 日 (sun, day)	1	0.0	puzzles10/03_hi.txt
+4	7	Level 1 · Warm-up Kanji	Tsuki 月 (moon)	2	0.12	puzzles10/04_tsuki.txt
+5	8	Level 1 · Warm-up Kanji	Ki 木 (tree)	4	0.64	puzzles10/05_ki.txt
+6	8	Level 1 · Warm-up Kanji	Tsuchi 土 (earth, soil)	2	0.14	puzzles10/06_tsuchi.txt
+7	8	Level 1 · Warm-up Kanji	Naka 中 (middle)	1	0.0	puzzles10/09_naka.txt
+8	8	Level 1 · Warm-up Kanji	Ta 田 (rice field)	1	0.0	puzzles10/10_ta.txt
+9	9	Level 1 · Warm-up Kanji	Ue 上 (up, above)	2	0.21	puzzles10/11_ue.txt
+10	9	Level 1 · Warm-up Kanji	Shita 下 (down, below)	2	0.21	puzzles10/12_shita.txt
+11	9	Level 1 · Warm-up Kanji	Kuchi 口 (mouth)	1	0.0	puzzles10/13_kuchi.txt
+12	9	Level 1 · Warm-up Kanji	Me 目 (eye)	1	0.0	puzzles10/14_me.txt
+13	10	Level 1 · Warm-up Kanji	Ō 王 (king)	2	0.08	puzzles10/15_o.txt
+14	10	Level 1 · Warm-up Kanji	Sei 正 (correct)	2	0.18	puzzles10/16_sei.txt
+15	10	Level 1 · Warm-up Kanji	Shi 止 (stop)	2	0.08	puzzles10/17_shi.txt
+16	10	Level 1 · Warm-up Kanji	Shutsu 出 (exit)	1	0.0	puzzles10/18_shutsu.txt
+17	11	Level 1 · Warm-up Kanji	Mon 門 (gate)	2	0.04	puzzles10/19_mon.txt
+18	11	Level 1 · Warm-up Kanji	En 円 (yen, circle)	2	0.05	puzzles10/20_en.txt
+19	11	Level 1 · Warm-up Kanji	Hyaku 百 (hundred)	2	0.04	puzzles10/21_hyaku.txt
+20	11	Level 1 · Warm-up Kanji	Ko 古 (old)	2	0.2	puzzles10/22_ko.txt
+21	12	Level 1 · Warm-up Kanji	Sō 早 (early)	2	0.14	puzzles10/23_so.txt
+22	12	Level 1 · Warm-up Kanji	Kō 工 (craft)	1	0.0	puzzles10/25_ko.txt
+23	12	Level 1 · Warm-up Kanji	San 三 (three)	2	0.08	puzzles10/26_san.txt
+24	12	Level 1 · Warm-up Kanji	Yon 四 (four)	2	0.12	puzzles10/27_yon.txt
+25	13	Level 1 · Warm-up Kanji	Go 五 (five)	2	0.06	puzzles10/28_go.txt
+26	13	Level 1 · Warm-up Kanji	Shiro 白 (white)	2	0.14	puzzles10/29_shiro.txt
+27	13	Level 1 · Warm-up Kanji	Kai 回 (turn, times)	1	0.0	puzzles10/32_kai.txt
+28	13	Level 1 · Warm-up Kanji	Nishi 西 (west)	2	0.1	puzzles10/33_nishi.txt
+29	14	Level 1 · Warm-up Kanji	Shina 品 (goods)	2	0.08	puzzles10/35_shina.txt
+30	14	Level 1 · Warm-up Kanji	Sato 里 (village)	2	0.08	puzzles10/36_sato.txt
+31	14	Level 1 · Warm-up Kanji	Gen 言 (word)	1	0.0	puzzles10/37_gen.txt
+32	14	Level 1 · Warm-up Kanji	Shu 主 (master)	2	0.12	puzzles10/38_shu.txt
+33	15	Level 2 · Easy	Shinkansen 新幹線 (bullet train)	2	0.03	puzzles/31_shinkansen.txt
+34	15	Level 2 · Easy	Taiko 太鼓 (drum)	2	0.151	puzzles/22_taiko.txt
+35	16	Level 2 · Easy	Suzu 鈴 (bell)	2	0.156	puzzles/18_suzu.txt
+36	16	Level 2 · Easy	Koma こま (spinning top)	2	0.178	puzzles/12_koma.txt
+37	17	Level 2 · Easy	Kasa 傘 (umbrella)	2	0.187	puzzles/19_kasa.txt
+38	17	Level 2 · Easy	Bonshō 梵鐘 (temple bell)	2	0.28	puzzles/32_bonsho.txt
+39	18	Level 2 · Easy	Geta 下駄 (wooden sandals)	2	0.347	puzzles/15_geta.txt
+40	18	Level 2 · Easy	Dango だんご (rice dumplings)	2	0.4	puzzles/08_dango.txt
+41	19	Level 2 · Easy	Kadomatsu 門松 (New Year pine)	3	0.196	puzzles/33_kadomatsu.txt
+42	19	Level 2 · Easy	Ema 絵馬 (wishing plaque)	3	0.253	puzzles/21_ema.txt
+43	20	Level 2 · Easy	Tokkuri とっくり (sake flask)	3	0.364	puzzles/10_tokkuri.txt
+44	20	Level 2 · Easy	Hagoita 羽子板 (New Year paddle)	3	0.391	puzzles/37_hagoita.txt
+45	21	Level 2 · Easy	Hyōtan ひょうたん (gourd)	3	0.444	puzzles/38_hyotan.txt
+46	21	Level 2 · Easy	Kakigōri かき氷 (shaved ice)	3	0.449	puzzles/27_kakigori.txt
+47	22	Level 2 · Easy	Kendama けん玉 (cup-and-ball toy)	3	0.467	puzzles/28_kendama.txt
+48	22	Level 2 · Easy	Kokeshi こけし (wooden doll)	3	0.498	puzzles/13_kokeshi.txt
+49	23	Level 2 · Easy	Bonsai 盆栽 (miniature tree)	3	0.502	puzzles/26_bonsai.txt
+50	23	Level 2 · Easy	Ishidōrō 石灯籠 (stone lantern)	3	0.533	puzzles/24_ishidoro.txt
+51	24	Level 2 · Easy	Kame 亀 (turtle)	3	0.56	puzzles/40_kame.txt
+52	24	Level 2 · Easy	Chasen 茶せん (tea whisk)	3	0.587	puzzles/39_chasen.txt
+53	25	Level 2 · Easy	Koinobori こいのぼり (carp streamers)	3	0.693	puzzles/29_koinobori.txt
+54	25	Level 2 · Easy	Yunomi 湯のみ (tea cup)	4	0.187	puzzles/07_yunomi.txt
+55	26	Level 2 · Easy	Sakura 桜 (cherry blossom)	4	0.36	puzzles/06_sakura.txt
+56	26	Level 2 · Easy	Fūrin 風鈴 (wind chime)	4	0.404	puzzles/16_furin.txt
+57	27	Level 2 · Easy	Shuriken 手裏剣 (ninja star)	4	0.538	puzzles/20_shuriken.txt
+58	27	Level 2 · Easy	Omamori お守り (lucky charm)	4	0.547	puzzles/35_omamori.txt
+59	28	Level 2 · Easy	Teru-teru-bōzu てるてる坊主 (sunshine doll)	4	0.64	puzzles/14_teruteru.txt
+60	28	Level 2 · Easy	Kaeru かえる (frog)	4	0.711	puzzles/41_kaeru.txt
+61	29	Level 2 · Easy	Sensu 扇子 (folding fan)	5	0.593	puzzles/30_sensu.txt
+62	29	Level 2 · Easy	Kagami-mochi 鏡もち (New Year rice cakes)	5	0.68	puzzles/09_kagami_mochi.txt
+63	30	Level 2 · Easy	Take 竹 (bamboo)	5	0.693	puzzles/23_take.txt
+64	30	Level 2 · Easy	Kitsune-men 狐面 (fox mask)	6	0.818	puzzles/34_kitsune.txt
+65	31	Level 2 · Easy	Onigiri おにぎり (rice ball)	8	0.759	puzzles/03_onigiri.txt
+66	31	Level 2 · Easy	Usagi うさぎ (rabbit)	8	0.804	puzzles/36_usagi.txt
+67	32	Level 2 · Easy	Yukidaruma 雪だるま (snowman)	8	0.876	puzzles/25_yukidaruma.txt
+68	32	Level 2 · Easy	Uchiwa うちわ (paper fan)	9	0.924	puzzles/17_uchiwa.txt
+69	33	Level 3 · Medium	Yakitori 焼き鳥 (grilled chicken skewers)	2	0.573	puzzles20/21_yakitori.txt
+70	34	Level 3 · Medium	Takoyaki たこ焼き (octopus dumplings)	3	0.135	puzzles20/25_takoyaki.txt
+71	35	Level 3 · Medium	Kaki 柿 (persimmon)	3	0.195	puzzles20/23_kaki.txt
+72	36	Level 3 · Medium	Komainu 狛犬 (shrine guardian lion-dog)	3	0.242	puzzles20/26_komainu.txt
+73	37	Level 3 · Medium	Fukurō ふくろう (owl)	3	0.245	puzzles20/27_fukuro.txt
+74	38	Level 3 · Medium	Nabe 鍋 (hot pot)	3	0.247	puzzles20/15_nabe.txt
+75	39	Level 3 · Medium	Gunbai 軍配 (sumo referee's fan)	3	0.3	puzzles20/19_gunbai.txt
+76	40	Level 3 · Medium	Tokkuri to ochoko とっくりとおちょこ (sake flask and cup)	3	0.355	puzzles20/09_tokkuri_ochoko.txt
+77	41	Level 3 · Medium	Mikoshi みこし (portable shrine)	3	0.38	puzzles20/14_mikoshi.txt
+78	42	Level 3 · Medium	Shiro 城 (castle)	3	0.39	puzzles20/02_shiro.txt
+79	43	Level 3 · Medium	Andon 行灯 (paper lamp)	3	0.405	puzzles20/13_andon.txt
+80	44	Level 3 · Medium	Oden おでん (skewered stew)	3	0.47	puzzles20/16_oden.txt
+81	45	Level 3 · Medium	Oni-men 鬼の面 (demon mask)	3	0.5	puzzles20/11_oni.txt
+82	46	Level 3 · Medium	Saka-daru 酒だる (sake barrel)	4	0.233	puzzles20/17_sakadaru.txt
+83	47	Level 3 · Medium	Hina-ningyō ひな人形 (festival dolls)	4	0.367	puzzles20/05_hina.txt
+84	48	Level 3 · Medium	Tako たこ (octopus)	4	0.44	puzzles20/28_tako.txt
+85	49	Level 3 · Medium	Bentō 弁当 (boxed lunch)	4	0.545	puzzles20/07_bento.txt
+86	50	Level 3 · Medium	Kazaguruma 風車 (pinwheel)	4	0.618	puzzles20/20_kazaguruma.txt
+87	51	Level 3 · Medium	Matsu 松 (pine tree)	4	0.863	puzzles20/10_matsu.txt
+88	52	Level 3 · Medium	Zōri 草履 (sandals)	5	0.515	puzzles20/24_zori.txt
+89	53	Level 3 · Medium	Kingyo 金魚 (goldfish)	5	0.615	puzzles20/06_kingyo.txt
+90	54	Level 3 · Medium	Nigiri-zushi にぎり寿司 (sushi)	5	0.647	puzzles20/04_nigiri.txt
+91	55	Level 3 · Medium	Taiko-bashi 太鼓橋 (arched bridge)	5	0.713	puzzles20/12_taikobashi.txt
+92	56	Level 3 · Medium	Kabuto 兜 (samurai helmet)	6	0.71	puzzles20/01_kabuto.txt
+93	57	Level 3 · Medium	Kani かに (crab)	7	0.395	puzzles20/22_kani.txt
+94	58	Level 3 · Medium	Kyūsu to yunomi 急須と湯のみ (teapot and cup)	7	0.565	puzzles20/03_kyusu.txt
+95	59	Level 3 · Medium	Shōgi no koma 将棋の駒 (shogi piece)	9	0.675	puzzles20/08_shogi.txt
+96	60	Level 3 · Medium	Okame おかめ (smiling woman mask)	15	0.865	puzzles20/18_okame.txt
+97	61	Level 4 · Hard	Shishimai 獅子舞 (lion dance)	3	0.221	puzzles25/09_shishimai.txt
+98	62	Level 4 · Hard	Nami 波 (great wave)	3	0.424	puzzles25/14_nami.txt
+99	63	Level 4 · Hard	Tonbo とんぼ (dragonfly)	3	0.485	puzzles25/06_tonbo.txt
+100	64	Level 4 · Hard	Chō ちょう (butterfly)	4	0.205	puzzles25/07_cho.txt
+101	65	Level 4 · Hard	Suisha-goya 水車小屋 (water mill)	4	0.49	puzzles25/10_suishagoya.txt
+102	66	Level 4 · Hard	Rikishi 力士 (sumo wrestler)	4	0.674	puzzles25/13_rikishi.txt
+103	67	Level 4 · Hard	Momiji もみじ (maple leaf)	5	0.47	puzzles25/01_momiji.txt
+104	68	Level 4 · Hard	Kinkaku 金閣 (Golden Pavilion)	5	0.483	puzzles25/04_kinkaku.txt
+105	69	Level 4 · Hard	Daibutsu 大仏 (Great Buddha)	5	0.592	puzzles25/03_daibutsu.txt
+106	70	Level 4 · Hard	Jinrikisha 人力車 (rickshaw)	6	0.555	puzzles25/11_jinrikisha.txt
+107	71	Level 4 · Hard	Tengu-men 天狗の面 (tengu mask)	7	0.928	puzzles25/05_tengu.txt
+108	72	Level 4 · Hard	Yakatabune 屋形船 (lantern-lit pleasure boat)	8	0.25	puzzles25/08_yakatabune.txt
+109	73	Level 4 · Hard	Hanabi 花火 (fireworks)	10	0.781	puzzles25/12_hanabi.txt
+110	74	Level 4 · Hard	Gasshō-zukuri 合掌造り (thatched farmhouse)	12	0.662	puzzles25/02_gassho.txt
+111	75	Level 5 · Expert	Torii 鳥居 (shrine gate)	3	0.162	puzzles30/02_torii.txt
+112	76	Level 5 · Expert	Fuji-san 富士山 (Mount Fuji)	3	0.279	puzzles30/01_fuji.txt
+113	77	Level 5 · Expert	Maneki-neko 招き猫 (lucky cat)	3	0.447	puzzles30/04_maneki_neko.txt
+114	78	Level 5 · Expert	Chōchin 提灯 (paper lantern)	4	0.407	puzzles30/05_chochin.txt
+115	79	Level 5 · Expert	Gojū-no-tō 五重塔 (five-story pagoda)	4	0.487	puzzles30/06_goju_no_to.txt
+116	80	Level 5 · Expert	Daruma だるま (wishing doll)	4	0.633	puzzles30/03_daruma.txt
+117	81	Level 5 · Expert	Rāmen ラーメン (noodle soup)	9	0.681	puzzles30/10_ramen.txt
+118	82	Level 5 · Expert	Tanchō 丹頂 (red-crowned crane)	9	0.749	puzzles30/08_tancho.txt
+119	83	Level 5 · Expert	Shiba-inu 柴犬 (Shiba dog)	11	0.709	puzzles30/07_shiba.txt
+120	84	Level 5 · Expert	Wagasa 和傘 (paper umbrella)	17	0.85	puzzles30/09_wagasa.txt
