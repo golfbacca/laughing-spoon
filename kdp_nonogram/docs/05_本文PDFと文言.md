@@ -6,14 +6,14 @@
 
 | もの | 場所 |
 |---|---|
-| 本文PDF（第2版・96ページ。ペンネーム入り） | `book/interior_v2.pdf` |
-| 並び順の表（番号・ページ・題・難しさ） | `book/interior_v2_並び順.tsv` |
+| 本文PDF（第3版・96ページ。ペンネーム入り） | `book/interior_v3.pdf` |
+| 並び順の表（番号・ページ・題・難しさ） | `book/interior_v3_並び順.tsv` |
 | 作る道具 | `tools/build_book.py` |
 
 作り直すとき：
 
 ```bash
-cd kdp_nonogram && python3 tools/build_book.py book/interior_v2.pdf "Seiji Harima"
+cd kdp_nonogram && python3 tools/build_book.py book/interior_v3.pdf "Harima Seiji"
 ```
 
 ペンネームを省くと `[PEN NAME]` と入る。日本語の書体が要るので、新しい環境では先に
@@ -66,11 +66,13 @@ cd kdp_nonogram && python3 tools/build_book.py book/interior_v2.pdf "Seiji Harim
 
 | 項目 | 決定 |
 |---|---|
-| **ペンネーム** | **はりま せいじ**。本には英語で **`Seiji Harima`**（名→姓の順）と入れた。これまで使った名義は「司 誠」と「はりま せいじ」。**次のぬりえも「はりま せいじ」で出す予定**なので、そろえる |
+| **ペンネーム** | **はりま せいじ**。本には英語で **`Harima Seiji`**（姓→名の順。既刊のKDP登録と同じつづり）と入れた。これまで使った名義は「司 誠」と「はりま せいじ」。**次のぬりえも「はりま せいじ」で出す予定**なので、そろえる |
 | 並び順 | この決め方でOK |
 | PDFの見た目・文言 | OK |
 
-⚠ **KDPの著者名は、既刊と1文字でも違うと別の著者として扱われる。** 既刊で「はりま せいじ」を英語でどうつづったか（`Seiji Harima` か、姓名の順が逆か、など）を登録の前に本人に確かめ、同じつづりにする。
+**既刊の登録を本人が画面で確認した（2026-12-16・KDPの電子書籍「詳細を編集」の著者欄）：`はりま せいじ`／`ハリマ セイジ`／`Harima Seiji`。** ローマ字は姓→名の順だったので、本の中もそれにそろえた（最初は `Seiji Harima` で組んだが、作り直した）。
+
+⚠ **KDPの著者名は、既刊と1文字でも違うと別の著者として扱われる。** 英語の本の登録画面は著者欄が「名（First name）」「姓（Last name）」に分かれているはずで、Amazonは「名 姓」の順に並べて出す。**商品ページに `Harima Seiji` と出るように入れる方法は、登録の手順書を作るときに画面を見て決める**（こちらからKDPの画面は見えないので、本人のスクリーンショットで確かめる）。
 
 ## 本に入れた英語の文言と日本語訳
 
@@ -83,12 +85,12 @@ cd kdp_nonogram && python3 tools/build_book.py book/interior_v2.pdf "Seiji Harim
 
 ### 著作権表示（2ページ）
 
-> Copyright © 2026 Seiji Harima. All rights reserved.
+> Copyright © 2026 Harima Seiji. All rights reserved.
 > No part of this book may be reproduced, stored, or shared in any form without written permission from the publisher, except for brief quotations in a review. You may photocopy puzzle pages for your own personal use.
 > All 120 puzzles were checked by computer: each one has exactly one solution and can be finished by logic alone, with no guessing.
 > First edition, 2026
 
-訳：著作権 © 2026 Seiji Harima。無断転載を禁じます。書評での短い引用を除き、発行者の書面の許可なく、
+訳：著作権 © 2026 Harima Seiji。無断転載を禁じます。書評での短い引用を除き、発行者の書面の許可なく、
 本書のどの部分も複製・保存・共有できません。ご自身で使うために問題ページをコピーするのは構いません。
 120問はすべてコンピュータで検査しました。どの問題も答えは1つだけで、当てずっぽうなしに論理だけで解き切れます。
 初版 2026年。
