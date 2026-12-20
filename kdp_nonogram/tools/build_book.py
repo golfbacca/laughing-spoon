@@ -7,7 +7,7 @@
 import sys, glob, os
 sys.path.insert(0, os.path.dirname(__file__))
 from nonogram import load, clues, check, title_of, _line_possible
-from build_sample import draw_puzzle, draw_title, W, H, MARGIN, ROOT
+from build_sample import title_runs, draw_puzzle, draw_title, W, H, MARGIN, ROOT
 from reportlab.pdfgen import canvas
 from reportlab.lib.units import inch
 
@@ -270,10 +270,19 @@ def solution_pages(c, book, page):
             c.setFont("Sans", 11); c.drawRightString(W - MARGIN, H - MARGIN - 10, f"Puzzles {b['no']}–{book[min(i + per, len(book)) - 1]['no']}")
         bx, by = MARGIN + (k % colsn) * bw, top - (k // colsn + 1) * bh
         draw_puzzle(c, b["grid"], b["no"], solved=True, box=(bx + 8, by + 24, bw - 16, bh - 30))
+        # 題の幅は実際の書体（日本語は IPAex）で測る。以前は全部を DejaVu で測っていて、
+        # 「76. Tokkuri to ochoko …」が枠を16ptはみ出し、KDPに内側の余白不足で弾かれた（2026-12-21）
         text, size = f"{b['no']}. {b['title']}", 10
-        while size > 6.5 and sum(c.stringWidth(ch, "Title", size) for ch in text) > bw - 6:
+        wid = lambda t, z: sum(c.stringWidth(x, "JP" if jp else "Title", z) for jp, x in title_runs(t))
+        while size > 6.5 and wid(text, size) > bw - 10:
             size -= 0.5
-        draw_title(c, bx + bw / 2, by + 9, text, size)
+        if wid(text, size) > bw - 10 and " (" in text:      # それでも入らなければ2行に分ける
+            a, e = text.split(" (", 1)
+            draw_title(c, bx + bw / 2, by + 13, a, 8)
+            draw_title(c, bx + bw / 2, by + 3.5, "(" + e, 8)
+        else:
+            assert wid(text, size) <= bw - 10, text
+            draw_title(c, bx + bw / 2, by + 9, text, size)
         if k == per - 1 or i == len(book) - 1:
             c.setFont("Sans", 10); c.drawCentredString(W / 2, MARGIN - 6, str(page))
             c.showPage(); page += 1

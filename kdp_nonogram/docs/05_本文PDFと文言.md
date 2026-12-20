@@ -6,14 +6,14 @@
 
 | もの | 場所 |
 |---|---|
-| 本文PDF（第3版・96ページ。ペンネーム入り） | `book/interior_v3.pdf` |
-| 並び順の表（番号・ページ・題・難しさ） | `book/interior_v3_並び順.tsv` |
+| 本文PDF（第3版・96ページ。ペンネーム入り） | `book/interior_v4.pdf` |
+| 並び順の表（番号・ページ・題・難しさ） | `book/interior_v4_並び順.tsv` |
 | 作る道具 | `tools/build_book.py` |
 
 作り直すとき：
 
 ```bash
-cd kdp_nonogram && python3 tools/build_book.py book/interior_v3.pdf "Harima Seiji"
+cd kdp_nonogram && python3 tools/build_book.py book/interior_v4.pdf "Harima Seiji"
 ```
 
 ペンネームを省くと `[PEN NAME]` と入る。日本語の書体が要るので、新しい環境では先に
@@ -182,3 +182,18 @@ Lucky charms and animals（縁起物と生きもの）／Buildings and scenes（
 - KDPへの登録の手順書（操作は本人。AI生成の申告の答え方を含む）
 - 商品説明文・キーワード・カテゴリ
 - 紙に刷った実物での確認（KDPの校正刷り）
+
+## 2026-12-21 第4版（KDPのプレビューアーのエラーを直した）
+
+KDPの印刷プレビューアーが **91ページで「内側マージンが不十分」** のエラーを出した
+（96ページの本は内側 0.375インチ＝27pt 以上、外側と上下は 0.25インチ＝18pt 以上が必要）。
+
+- 原因：解答の題名の幅を、日本語の部分まで欧文の書体（DejaVu）で測っていた。
+  いちばん長い `76. Tokkuri to ochoko とっくりとおちょこ (sake flask and cup)` が枠を約16ptはみ出し、
+  内側の余白が24ptになっていた（実測）
+- 直し：実際の書体で測る。最小の大きさでも入らない題は2行に分ける（76番だけが該当）
+- 実測（全96ページ・144dpiで描いて測定）：最小の余白は 内31.5／外31.5／上30.0／下26.5 pt。**下限割れは0ページ**
+- ページ数は96のまま。**表紙（`cover_v1.pdf`）は作り直し不要**
+- プレビューアーで確認できたこと：表紙の背の位置は合っている、バーコードは白い箱に収まる、著者名は `Harima Seiji` と出る
+
+教訓：**余白は「設定値」ではなく、描いたあとの絵を測って確かめる。** `interior_v3` は測らずに出した。
